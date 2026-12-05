@@ -1,0 +1,12 @@
+model_config,file,item_set,sampling,max_new_tokens,n_items,score,score_pct,truncated_items,mean_latency_s,mean_completion_tokens,mean_tok_s,by_category
+"Qwen3-VL-8B (OVMS, non-thinking)",res_qwen3vl.json,all 31 items,greedy,not recorded (longest answer 885 tokens),31,28.58,92.2,0,2.0,126,61.4,math=5; logic=5; code=5; json=3.75; instr=3; summary=2.83333; vision=4
+Qwen3.5-4B plain (GenAI),res_q35_k0.json,all 31 items,greedy,3000,31,16.5,53.2,14,18.5,1863,100.3,math=5; logic=3; code=1; json=2.5; instr=1; summary=0; vision=4
+Qwen3.5-4B + MTP K=3 (GenAI),res_q35_k3.json,all 31 items,greedy,3000,31,17.5,56.5,13,12.9,1829,141.3,math=5; logic=2; code=2; json=3.5; instr=1; summary=0; vision=4
+"Qwen3.5-4B + MTP K=3, thinking off (GenAI)",res_q35_k3_nothink.json,all 31 items,"greedy, enable_thinking=False",3000,31,27.12,87.5,0,1.2,175,129.5,math=6; logic=5; code=4; json=3.05; instr=3; summary=2.06667; vision=4
+"Qwen3.5-4B plain, thinking off (GenAI)",res_q35_k0_nothink.json,all 31 items,"greedy, enable_thinking=False",3000,31,27.12,87.5,0,1.8,176,94.1,math=6; logic=5; code=4; json=3.05; instr=3; summary=2.06667; vision=4
+"Qwen3.5-4B + MTP K=3, 8000-token cap (re-run of 15 items)",res_q35_k3_long.json,15 items,greedy,8000,15,5.0,33.3,10,45.6,6637,145.4,math=1; logic=1; code=1; json=1; instr=0; summary=1
+"Qwen3.5-4B plain, sampled",res_q35_k0_samp.json,10-item subset,T=0.6 top_p=0.95 top_k=20,6000,10,7.0,70.0,4,29.7,2980,101.4,math=2; logic=2; code=2; json=0; instr=1; summary=0
+"Qwen3.5-4B + MTP K=3, sampled",res_q35_k3_samp.json,10-item subset,T=0.6 top_p=0.95 top_k=20,6000,10,8.0,80.0,3,16.6,2339,146.8,math=3; logic=2; code=2; json=1; instr=0; summary=0
+"Phi-4-reasoning, temperature 0",res_phi4.json,27 text items,"T=0, top_p=1",4096,27,2.0,7.4,25,91.7,3836,42.0,math=1; logic=0; code=0; json=1; instr=0; summary=0
+"Phi-4-reasoning, T=0.8 top_p=0.95 (explicit)",res_phi4_t08.json,10-item subset,T=0.8 top_p=0.95,"not recorded (longest answer 1971 tokens, none truncated)",10,9.5,95.0,0,15.9,714,45.1,math=3; logic=2; code=2; json=1; instr=1; summary=0.5
+"Phi-4-reasoning, server defaults (T=0.8 top_p=0.95 top_k=50)",res_phi4_default.json,10-item subset,server generation_config,"not recorded (longest answer 1580 tokens, none truncated)",10,10.0,100.0,0,15.6,697,44.7,math=3; logic=2; code=2; json=1; instr=1; summary=1

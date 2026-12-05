@@ -1,0 +1,6 @@
+Code: MIT (see LICENSE).
+Results, charts and prose: CC BY 4.0 - please credit "Dr. Emeka Patrick Chukwuka, ALAFIAAI".
+Third-party models (Qwen3.5, Qwen3-VL, Phi-4-reasoning) and software (OpenVINO, OpenVINO GenAI,
+OpenVINO Model Server) keep their own licenses; none of their weights are redistributed here.
+All prompts and test items in this repository are synthetic. No real personal, patient or
+clinical data was used.
