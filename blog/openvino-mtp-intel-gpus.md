@@ -4,7 +4,10 @@ description: "We benchmarked multi-token prediction (MTP) speculative decoding i
 date: 2026-12-05
 author: "Dr. Emeka Patrick Chukwuka, ALAFIAAI"
 tags: [openvino, intel-arc, local-llm, speculative-decoding, mtp, benchmarking, qwen, phi-4]
+canonical_url: https://eehlss.dev/2026/12/05/openvino-mtp-intel-arc-benchmark/
 ---
+
+> Originally published at [eehlss.dev](https://eehlss.dev/2026/12/05/openvino-mtp-intel-arc-benchmark/). This copy is kept in the repo for reference.
 
 # Faster local LLMs on Intel GPUs with OpenVINO MTP: what we measured, and what surprised us
 

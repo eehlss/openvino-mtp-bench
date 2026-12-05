@@ -6,8 +6,9 @@ hardware (an Arc B580 discrete GPU, an Arc 140T integrated GPU, and a desktop CP
 synthetic quality check that asks the question speed numbers never answer: *is the faster model
 actually the better choice?*
 
-Published by [ALAFIAAI](https://alafiaai.io) - Dr. Emeka Patrick Chukwuka. Blog write-up:
-[`blog/openvino-mtp-intel-gpus.md`](blog/openvino-mtp-intel-gpus.md).
+**Read the full write-up:** [eehlss.dev/2026/12/05/openvino-mtp-intel-arc-benchmark](https://eehlss.dev/2026/12/05/openvino-mtp-intel-arc-benchmark/)
+
+Published by [ALAFIAAI](https://alafiaai.io) - Dr. Emeka Patrick Chukwuka. The article is also archived in this repo at [`blog/openvino-mtp-intel-gpus.md`](blog/openvino-mtp-intel-gpus.md).
 
 > All prompts and test items are synthetic. No real personal, patient or clinical data was used.
 > This is engineering benchmarking only and makes no medical claims.
